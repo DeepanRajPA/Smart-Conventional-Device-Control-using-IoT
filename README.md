@@ -2,11 +2,11 @@
 
 A comprehensive IoT system designed to monitor electrical parameters and enable efficient load management through local and remote interfaces using ESP32 microcontroller.
 
-## 📋 System Overview
+##  System Overview
 
 The system monitors electrical parameters and enables efficient load management through both local and remote interfaces. It integrates sensing, processing, communication, and control modules into a unified system. Voltage and current signals are continuously acquired, processed by the ESP32, and displayed locally for real-time observation while simultaneously transmitting data to a cloud platform (Blynk) for remote monitoring and control via mobile application.
 
-## 🛠️ Hardware Architecture
+##  Hardware Architecture
 
 ### ESP32 Microcontroller
 - Dual-core 32-bit processor (240 MHz)
@@ -45,7 +45,7 @@ The system monitors electrical parameters and enables efficient load management 
 - Common ground across all modules
 - 3.3V and 5V distribution for sensors and relay
 
-## 💻 Firmware Implementation
+##  Firmware Implementation
 
 ### Key Features
 - **Blynk Integration**: Cloud connectivity with template authentication
@@ -67,7 +67,7 @@ The system monitors electrical parameters and enables efficient load management 
 - Instantaneous OLED feedback on relay state changes
 - Continuous loop maintaining Blynk connection and timer execution
 
-## 📊 System Workflow
+##  System Workflow
 
 1. **Data Acquisition**: Samples voltage and current every second
 2. **Processing**: Computes RMS values and applies calibration
@@ -76,7 +76,7 @@ The system monitors electrical parameters and enables efficient load management 
 5. **Remote Control**: Processes user commands from mobile app to control relay
 6. **Load Management**: Switches AC appliances on/off as commanded
 
-## 🔌 Pin Configuration
+##  Pin Configuration
 
 | Component | GPIO Pin |
 |-----------|----------|
@@ -86,7 +86,7 @@ The system monitors electrical parameters and enables efficient load management 
 | OLED SDA | GPIO 8 |
 | OLED SCL | GPIO 9 |
 
-## 📦 Required Libraries
+##  Required Libraries
 
 - WiFi.h
 - BlynkSimpleEsp32.h
@@ -95,7 +95,7 @@ The system monitors electrical parameters and enables efficient load management 
 - Adafruit_SSD1306.h
 - ZMPT101B.h
 
-## 🔧 Configuration
+##  Configuration
 
 1. Set Blynk credentials:
    - `BLYNK_TEMPLATE_ID`
@@ -109,7 +109,7 @@ The system monitors electrical parameters and enables efficient load management 
    - ACS712 sensitivity: 0.066 V/A
    - Initial zero offset: 2048.0
 
-## 📈 Applications
+##  Applications
 
 - Smart home energy management
 - Industrial load monitoring
@@ -117,7 +117,7 @@ The system monitors electrical parameters and enables efficient load management 
 - Real-time electrical parameter tracking
 - Efficient power consumption analysis
 
-## 👨‍💻 Author
+##  Author
 
 **DeepanRajPA**
 
